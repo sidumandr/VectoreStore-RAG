@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-groq
+python-dotenv
+langchain-chroma
+langchain-huggingface
+sentence-transformers
